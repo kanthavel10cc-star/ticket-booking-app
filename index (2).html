@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Online Ticket Booking</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(pink, cyan);
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input,
+        select {
+            width: 90%;
+            padding: 8px;
+            margin: 8px;
+        }
+
+        button {
+            background: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 95%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Ticket Booking App</h1>
+
+    <div class="container">
+
+        <form>
+
+            <label>Name</label><br>
+            <input type="text" placeholder="Enter your name"><br>
+
+            <label>Phone Number</label><br>
+            <input type="text" placeholder="Enter phone number"><br>
+
+            <label>Email</label><br>
+            <input type="email" placeholder="Enter email"><br>
+
+            <label>Select Ticket Type</label><br>
+            <select>
+                <option>Train - ₹150</option>
+                <option>Bus - ₹100</option>
+                <option>Flight - ₹2000</option>
+                <option>Cricket Match - ₹500</option>
+                <option>Football Match - ₹400</option>
+            </select>
+
+            <br>
+
+            <label>From</label><br>
+            <input type="text" placeholder="Starting place">
+
+            <br>
+
+            <label>To</label><br>
+            <input type="text" placeholder="Destination">
+
+            <br>
+
+            <label>Date</label><br>
+            <input type="date">
+
+            <br>
+
+            <label>Number of Tickets</label><br>
+            <input type="number">
+
+            <br>
+
+            <label>Payment Method</label><br>
+
+            <input type="radio" name="pay"> UPI
+            <input type="radio" name="pay"> Card
+            <input type="radio" name="pay"> Cash
+
+            <br><br>
+
+            <button type="submit">Book Ticket</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
